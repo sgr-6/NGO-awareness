@@ -526,6 +526,50 @@ section {
     font-weight: 500;
 }
 
+/* Get Involved Section */
+.get-involved-section {
+    background-color: #fff;
+    padding-bottom: 8rem;
+}
+
+.involvement-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.involve-card {
+    padding: 3rem 2rem;
+    border-radius: 12px;
+    background-color: var(--neutral-light);
+    border: 1px solid rgba(0,0,0,0.05);
+    transition: var(--transition);
+}
+
+.involve-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.08);
+}
+
+.involve-icon {
+    color: var(--primary-color);
+    margin-bottom: 1.5rem;
+}
+
+.involve-title {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.involve-desc {
+    color: var(--text-muted);
+    margin-bottom: 2rem;
+}
+
+.text-center {
+    text-align: center;
+}
+
 /* Responsive (Initial pass) */
 @media (max-width: 900px) {
     .main-nav {
