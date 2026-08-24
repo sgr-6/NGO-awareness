@@ -463,6 +463,69 @@ section {
     letter-spacing: 1px;
 }
 
+/* Updates Section */
+.updates-section {
+    background-color: var(--neutral-light);
+}
+
+.updates-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 2.5rem;
+}
+
+.update-card {
+    background-color: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    transition: var(--transition);
+}
+
+.update-card:hover {
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+    transform: translateY(-5px);
+}
+
+.update-img-wrap {
+    height: 240px;
+    overflow: hidden;
+}
+
+.update-img-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.update-card:hover .update-img-wrap img {
+    transform: scale(1.05);
+}
+
+.update-content {
+    padding: 2rem;
+}
+
+.update-caption {
+    font-size: 1.05rem;
+    color: var(--text-main);
+    margin-bottom: 1.5rem;
+    line-height: 1.5;
+}
+
+.update-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.update-tags span {
+    font-size: 0.85rem;
+    color: var(--primary-color);
+    font-weight: 500;
+}
+
 /* Responsive (Initial pass) */
 @media (max-width: 900px) {
     .main-nav {
