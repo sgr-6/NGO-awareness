@@ -1,0 +1,43 @@
+/* Variables & Reset */
+:root {
+    --primary-color: #E68A00; /* Marigold/Turmeric Gold */
+    --primary-hover: #CC7A00;
+    --secondary-color: #388E3C; /* Leaf Green */
+    --neutral-dark: #121C2D; /* Ink Navy */
+    --neutral-light: #F9F7F2; /* Warm Off-white */
+    --text-main: #333333;
+    --text-muted: #666666;
+    
+    --font-heading: 'Playfair Display', serif;
+    --font-body: 'Work Sans', sans-serif;
+    
+    --transition: all 0.3s ease;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-body);
+    color: var(--text-main);
+    background-color: var(--neutral-light);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    color: var(--neutral-dark);
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
