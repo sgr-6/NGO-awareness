@@ -269,6 +269,71 @@ section {
     }
 }
 
+/* Section Titles */
+.section-title {
+    font-size: clamp(2rem, 3vw, 2.5rem);
+    margin-bottom: 1.5rem;
+    color: var(--neutral-dark);
+}
+
+/* About Section */
+.about-section {
+    background-color: var(--neutral-light);
+}
+
+.about-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+    margin-bottom: 4rem;
+}
+
+.about-text p {
+    margin-bottom: 1.5rem;
+    font-size: 1.1rem;
+    color: var(--text-muted);
+}
+
+.about-image img {
+    border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.trust-strip {
+    background-color: #fff;
+    padding: 3rem;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+.trust-title {
+    font-family: var(--font-body);
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--text-muted);
+    margin-bottom: 2rem;
+}
+
+.cert-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+}
+
+.cert-badge {
+    background-color: var(--neutral-light);
+    color: var(--neutral-dark);
+    padding: 0.5rem 1rem;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    border: 1px solid rgba(0,0,0,0.05);
+}
+
 /* Responsive (Initial pass) */
 @media (max-width: 900px) {
     .main-nav {
@@ -330,6 +395,10 @@ section {
 @media (max-width: 480px) {
     .hero-ctas {
         flex-direction: column;
+    }
+    .about-content {
+        grid-template-columns: 1fr;
+        gap: 2rem;
     }
 }
 
